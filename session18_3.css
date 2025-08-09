@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.first {
+    background-color: red;
+    width: 382px;
+    height: 83px;
+    text-align: center;
+    padding-top: 12px;
+}
+
+h3 {
+    color: white;
+}
+
+.toDoList {
+    width: 382px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    display: flex;
+    flex-direction: column;
+}
+.toDoList label {
+  padding-left: 20px;
+  line-height: 3;
+  user-select: none;
+  
+}
+.toDoList2 {
+  text-decoration: line-through;
+  color: #888888;
+}
+.toDoList label:nth-child(odd) {
+  background-color: #f9f9f9; /* màu nền dòng lẻ */
+}
+
+.toDoList label:nth-child(even) {
+  background-color: #eeeeee; /* màu nền dòng chẵn */
+}
+.title input{
+    width: 300px;
+}
